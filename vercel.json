@@ -9,8 +9,9 @@
     }
   },
   "rewrites": [
-    { "source": "/mcp", "destination": "/api/mcp-endpoint" },
-    { "source": "/health", "destination": "/api/health-endpoint" },
+    { "source": "/mcp", "destination": "/api/index?__twiggy_path=__mcp" },
+    { "source": "/health", "destination": "/api/index?__twiggy_path=__health" },
+    { "source": "/api/:path*", "destination": "/api/index?__twiggy_path=:path*" },
     {
       "source": "/((?!api/|api$|mcp$|health$|food/|assets/|catalog/|categories/).*)",
       "destination": "/index.html"
