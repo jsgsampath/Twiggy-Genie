@@ -111,6 +111,10 @@ To run the live Groq evaluation against a running backend, configure the key and
 
 ## Deployment
 
+The production storefront is at [Twiggy Genie](https://twiggy-genie-pied-ten.vercel.app). The same origin hosts the [health endpoint](https://twiggy-genie-pied-ten.vercel.app/health) and the authenticated MCP endpoint at `https://twiggy-genie-pied-ten.vercel.app/mcp`.
+
+Vercel serves the frontend and runs the Express API as a function. Neon PostgreSQL stores persistent data and Groq provides AI inference. The production build applies migrations and seeds an empty catalogue. In the serverless deployment, simulated order progress is updated when orders are requested. Service availability depends on provider limits and account status.
+
 For a single service, provision PostgreSQL with TLS, set the private environment variables, run `npm ci && npm run build`, then `npm run db:migrate && npm run db:seed` as a release step. Start with `NODE_ENV=production npm start`. Set PORT and FRONTEND_URL for the host. Allow streaming on /api/chat, /api/orders/:id/events and /mcp.
 
 For local Docker deployment set JWT_SECRET and optionally POSTGRES_PASSWORD, then run `docker compose up --build`. Open http://localhost:4000. For a separate frontend, set VITE_API_URL at build time and allow its origin on the backend.
