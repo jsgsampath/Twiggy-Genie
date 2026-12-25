@@ -1,1 +1,19 @@
-{"buildCommand":"npm run build","outputDirectory":"dist/web","rewrites":[{"source":"/((?!food/|assets/|catalog/|categories/).*)","destination":"/index.html"}]}
+{
+  "framework": "vite",
+  "buildCommand": "npm run build && node scripts/vercel-prepare-db.mjs",
+  "outputDirectory": "dist/web",
+  "functions": {
+    "api/*.ts": {
+      "maxDuration": 120,
+      "includeFiles": "data/{official/twiggy_genie_v1/*.json,restaurant-presentation.json}"
+    }
+  },
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/mcp-endpoint" },
+    { "source": "/health", "destination": "/api/health-endpoint" },
+    {
+      "source": "/((?!api/|api$|mcp$|health$|food/|assets/|catalog/|categories/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

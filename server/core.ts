@@ -193,35 +193,43 @@ export async function place(id:string,confirmation:string,budgetLimit?:number,co
  return order;
 })}
 export async function orderFor(id:string,orderId:string){
+ await tick(id);
  const order=await db.order.findFirst({where:{id:orderId,userId:id},include:{items:true,history:{orderBy:{createdAt:'asc'}}}});
  if(!order)return fail('NOT_FOUND','Order not found',404);
  const restaurant=await db.restaurant.findUnique({where:{id:order.restaurantId},select:{id:true,name:true,city:true}});
  return {...order,restaurant};
 }
 export async function listOrders(id:string){
+ await tick(id);
  const orders=await db.order.findMany({where:{userId:id},include:{items:true},orderBy:{createdAt:'desc'},take:100});
  const restaurants=await db.restaurant.findMany({where:{id:{in:[...new Set(orders.map(o=>o.restaurantId))]}},select:{id:true,name:true,city:true}});
  const byId=new Map(restaurants.map(r=>[r.id,r]));
  return orders.map(o=>({...o,restaurant:byId.get(o.restaurantId)??null}));
 }
-export async function cancel(id:string,orderId:string){return locked(id,async tx=>{
+export async function cancel(id:string,orderId:string){await tick(id);return locked(id,async tx=>{
  const changed=await tx.order.updateMany({where:{id:orderId,userId:id,status:{in:['PLACED','ACCEPTED']}},data:{status:'CANCELLED'}});
  if(!changed.count)fail('CANCEL','Order not found or no longer cancellable',409);
  await tx.orderStatusHistory.create({data:{orderId,status:'CANCELLED'}});
  return tx.order.findUnique({where:{id:orderId},include:{items:true,history:true}});
 })}
-export async function tick(){
+export async function tick(userId?:string){
  const interval=Number(process.env.ORDER_SIMULATION_INTERVAL_SECONDS??15)*1000;
  if(!Number.isFinite(interval)||interval<1000)throw new Error('ORDER_SIMULATION_INTERVAL_SECONDS must be at least 1');
  const states=['PLACED','ACCEPTED','PREPARING','OUT_FOR_DELIVERY','DELIVERED'];
- const orders=await db.order.findMany({where:{status:{in:states.slice(0,-1)}}});
+ const orders=await db.order.findMany({where:{status:{in:states.slice(0,-1)},...(userId?{userId}:{})}});
  const failures:unknown[]=[];
  for(const o of orders){
   const index=states.indexOf(o.status);
   if(Date.now()-o.createdAt.getTime()<interval*(index+1))continue;
   try{await locked(o.userId,async tx=>{
-   const n=await tx.order.updateMany({where:{id:o.id,status:o.status},data:{status:states[index+1]}});
-   if(n.count)await tx.orderStatusHistory.create({data:{orderId:o.id,status:states[index+1]}});
+   let status=o.status;
+   for(let next=index+1;next<states.length;next++){
+    if(Date.now()-o.createdAt.getTime()<interval*next)break;
+    const n=await tx.order.updateMany({where:{id:o.id,status},data:{status:states[next]}});
+    if(!n.count)break;
+    await tx.orderStatusHistory.create({data:{orderId:o.id,status:states[next]}});
+    status=states[next];
+   }
   })}catch(error){failures.push(error);console.error('Simulator order transition failed',JSON.stringify({orderId:o.id,...diagnostic(error)}))}
  }
  if(failures.length)throw new Error('Simulator failed to transition '+failures.length+' order(s)');
