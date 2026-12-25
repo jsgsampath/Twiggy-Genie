@@ -1,0 +1,1 @@
+ALTER TABLE "OrderConfirmation" ADD COLUMN "highValueApproved" BOOLEAN NOT NULL DEFAULT false;

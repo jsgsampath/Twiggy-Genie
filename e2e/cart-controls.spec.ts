@@ -1,0 +1,41 @@
+import {test,expect} from '@playwright/test';
+import {mkdir} from 'node:fs/promises';
+for(const width of [1440,390]){
+ test('cart controls synchronize on '+width,async({page,request})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize({width,height:900});
+  const auth=await request.post('/api/eval/token',{data:{city:'Bengaluru',diet:'nonveg',allergens:[],budget:10000}});
+  const {token}=await auth.json(),headers={Authorization:'Bearer '+token};
+  await page.addInitScript(t=>{localStorage.setItem('twiggy-token',t);localStorage.setItem('twiggy-city','Bengaluru')},token);
+  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+  page.on('requestfailed',r=>{if(r.resourceType()==='image'&&!r.failure()?.errorText.includes('ABORTED'))errors.push(r.url())});
+  const cart=async()=>await (await request.get('/api/cart',{headers})).json();
+  await page.goto('/restaurants/R001');
+  await page.locator('#dish-D0008').getByRole('button',{name:'Add',exact:true}).click();
+  await expect.poll(async()=>(await cart()).items.length).toBe(1);
+  await page.locator('#dish-D0005').getByRole('button',{name:'Add',exact:true}).click();
+  await expect.poll(async()=>(await cart()).items.length).toBe(2);
+  await page.goto('/genie');
+  if(width===390)await page.getByRole('button',{name:'Live cart'}).click();
+  const live=page.locator('.chat-cart');
+  await expect(live.locator('.cart-line')).toHaveCount(2);
+  const dosa=live.locator('.cart-line').filter({hasText:'Masala Dosa (Regular)'});
+  const plus=dosa.getByRole('button',{name:/Increase/}),minus=dosa.getByRole('button',{name:/Decrease/});
+  await plus.click();await plus.click();await plus.click();
+  await expect.poll(async()=>(await cart()).items.find((i:any)=>i.dishId==='D0008')?.quantity).toBe(4);
+  await minus.click();await minus.click();
+  await expect.poll(async()=>(await cart()).items.find((i:any)=>i.dishId==='D0008')?.quantity).toBe(2);
+  await expect(dosa.getByText('2',{exact:true})).toBeVisible();
+  await mkdir('reports/screenshots',{recursive:true});
+  await page.screenshot({path:'reports/screenshots/live-cart-'+width+'.png',fullPage:true});
+  await minus.click();await expect(dosa.getByText('1',{exact:true})).toBeVisible();await minus.click();
+  await expect(dosa).toHaveCount(0);
+  await page.goto('/restaurants/R001');
+  await expect(page.locator('#dish-D0008').getByRole('button',{name:'Add',exact:true})).toBeVisible();
+  await page.goto('/cart');await expect(page.locator('.cart-line')).toHaveCount(1);
+  await page.reload();await expect(page.locator('.cart-line')).toHaveCount(1);
+  await page.locator('.cart-line').getByRole('button',{name:/Remove Idli Sambar/}).click();
+  await expect(page.getByText('Your cart is empty.')).toBeVisible();
+  expect((await cart()).total).toBe(0);expect(errors).toEqual([]);
+ });
+}

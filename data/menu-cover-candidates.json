@@ -1,0 +1,98 @@
+[
+  {
+    "cuisine": "Seafood",
+    "file": "assets/menu-cover-candidates/menu-cover-07.jpg",
+    "slug": "menu-cover-07",
+    "source": "https://commons.wikimedia.org/wiki/File:Seer_Fish_Fry.JPG",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Seer_Fish_Fry.JPG/1280px-Seer_Fish_Fry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Seer Fish Fry.JPG",
+    "artist": "Nithin bolar k",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "theme": "Seafood"
+  },
+  {
+    "cuisine": "Seafood",
+    "file": "assets/menu-cover-candidates/menu-cover-08.jpg",
+    "slug": "menu-cover-08",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Mackeral_Fry.JPG",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Indian_Mackeral_Fry.JPG/1280px-Indian_Mackeral_Fry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Indian Mackeral Fry.JPG",
+    "artist": "Nithin bolar k",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "theme": "Seafood"
+  },
+  {
+    "cuisine": "Seafood",
+    "file": "assets/menu-cover-candidates/menu-cover-09.jpg",
+    "slug": "menu-cover-09",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Rice_Dhal_%26_Seer_Fish_Fry.JPG",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/White_Rice_Dhal_%26_Seer_Fish_Fry.JPG/1280px-White_Rice_Dhal_%26_Seer_Fish_Fry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:White Rice Dhal & Seer Fish Fry.JPG",
+    "artist": "Nithin bolar k",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "theme": "Seafood"
+  },
+  {
+    "cuisine": "Seafood",
+    "file": "assets/menu-cover-candidates/menu-cover-10.jpg",
+    "slug": "menu-cover-10",
+    "source": "https://commons.wikimedia.org/wiki/File:Fish_Fry_-_Kolkata_2014-02-13_2642.JPG",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fish_Fry_-_Kolkata_2014-02-13_2642.JPG/1280px-Fish_Fry_-_Kolkata_2014-02-13_2642.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Fish Fry - Kolkata 2014-02-13 2642.JPG",
+    "artist": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "theme": "Seafood"
+  },
+  {
+    "cuisine": "Chinese",
+    "file": "assets/menu-cover-candidates/licensed-menu-05.jpg",
+    "slug": "licensed-menu-05",
+    "source": "https://commons.wikimedia.org/wiki/File:Hakka_Noodles,_Veg_Manchurian_PK009.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hakka_Noodles%2C_Veg_Manchurian_PK009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Hakka Noodles, Veg Manchurian PK009.jpg",
+    "artist": "PallaviKhale",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "theme": "Chinese"
+  },
+  {
+    "cuisine": "Chinese",
+    "file": "assets/menu-cover-candidates/licensed-menu-06.jpg",
+    "slug": "licensed-menu-06",
+    "source": "https://commons.wikimedia.org/wiki/File:Veg_Gobhi_Manchurian.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Veg_Gobhi_Manchurian.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Veg Gobhi Manchurian.JPG",
+    "artist": "Sanya1492",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "theme": "Chinese"
+  },
+  {
+    "cuisine": "Healthy",
+    "file": "assets/menu-cover-candidates/licensed-menu-07.jpg",
+    "slug": "licensed-menu-07",
+    "source": "https://commons.wikimedia.org/wiki/File:Kodo_millet_khichdi.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kodo_millet_khichdi.jpg/1280px-Kodo_millet_khichdi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Kodo millet khichdi.jpg",
+    "artist": "Medhi jyoti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "theme": "Healthy"
+  },
+  {
+    "cuisine": "Street Food",
+    "file": "assets/menu-cover-candidates/licensed-menu-08.jpg",
+    "slug": "licensed-menu-08",
+    "source": "https://commons.wikimedia.org/wiki/File:Pav_Bhaji_%E2%80%93_Popular_Indian_Street_Food.png",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pav_Bhaji_%E2%80%93_Popular_Indian_Street_Food.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "title": "File:Pav Bhaji – Popular Indian Street Food.png",
+    "artist": "PrabhatRanaWiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "theme": "Street Food"
+  }
+]

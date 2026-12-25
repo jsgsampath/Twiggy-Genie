@@ -1,0 +1,23 @@
+{
+  "R001": {
+    "file": "assets/restaurant-photos/chaat-hub-1-cover-v2.jpg",
+    "slug": "chaat-hub-1-cover-v2",
+    "theme": "chaat",
+    "source": "https://commons.wikimedia.org/wiki/File:Paani_Puri.jpg",
+    "artist": "Prads2189"
+  },
+  "R031": {
+    "file": "assets/restaurant-photos/biryani-express-31-cover-v2.jpg",
+    "slug": "biryani-express-31-cover-v2",
+    "theme": "biryani",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_biryani_rice.jpg",
+    "artist": "Karan Jagdale"
+  },
+  "R085": {
+    "file": "assets/restaurant-photos/sweet-corner-85-cover-v2.jpg",
+    "slug": "sweet-corner-85-cover-v2",
+    "theme": "sweets",
+    "source": "https://commons.wikimedia.org/wiki/File:Gulab_jamun.jpg",
+    "artist": "Sharath Prasad"
+  }
+}

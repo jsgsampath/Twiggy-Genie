@@ -1,0 +1,2652 @@
+{
+  "dish": {
+    "D0006": {
+      "path": "/catalog/dish/D0006.webp",
+      "small": "/catalog/dish/D0006-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Medu_Vada.JPG",
+      "artist": "Lubnakarim06",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "D0751": {
+      "path": "/catalog/dish/D0751.webp",
+      "small": "/catalog/dish/D0751-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
+      "artist": "Sapra5379",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "D0203": {
+      "path": "/catalog/dish/D0203.webp",
+      "small": "/catalog/dish/D0203-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg",
+      "artist": "Radhikamprabhu82",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "D0202": {
+      "path": "/catalog/dish/D0202.webp",
+      "small": "/catalog/dish/D0202-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_from_Nagpur.JPG",
+      "artist": "Dheerajk88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "D0102": {
+      "path": "/catalog/dish/D0102.webp",
+      "small": "/catalog/dish/D0102-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vada_Pav-Indian_street_food.JPG",
+      "artist": "Rutvi Mistry",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "D0101": {
+      "path": "/catalog/dish/D0101.webp",
+      "small": "/catalog/dish/D0101-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bambayya_Pav_bhaji.jpg",
+      "artist": "Rupali Banarase",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "D0001": {
+      "path": "/catalog/dish/D0001.webp",
+      "small": "/catalog/dish/D0001-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0003": {
+      "path": "/catalog/dish/D0003.webp",
+      "small": "/catalog/dish/D0003-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0007": {
+      "path": "/catalog/dish/D0007.webp",
+      "small": "/catalog/dish/D0007-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0551": {
+      "path": "/catalog/dish/D0551.webp",
+      "small": "/catalog/dish/D0551-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0153": {
+      "path": "/catalog/dish/D0153.webp",
+      "small": "/catalog/dish/D0153-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0276": {
+      "path": "/catalog/dish/D0276.webp",
+      "small": "/catalog/dish/D0276-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0951": {
+      "path": "/catalog/dish/D0951.webp",
+      "small": "/catalog/dish/D0951-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0151": {
+      "path": "/catalog/dish/D0151.webp",
+      "small": "/catalog/dish/D0151-sm.webp",
+      "source": "urn:twiggy:generated:dish-01:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0005": {
+      "path": "/catalog/dish/D0005.webp",
+      "small": "/catalog/dish/D0005-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0631": {
+      "path": "/catalog/dish/D0631.webp",
+      "small": "/catalog/dish/D0631-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0031": {
+      "path": "/catalog/dish/D0031.webp",
+      "small": "/catalog/dish/D0031-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0002": {
+      "path": "/catalog/dish/D0002.webp",
+      "small": "/catalog/dish/D0002-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0051": {
+      "path": "/catalog/dish/D0051.webp",
+      "small": "/catalog/dish/D0051-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0052": {
+      "path": "/catalog/dish/D0052.webp",
+      "small": "/catalog/dish/D0052-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0053": {
+      "path": "/catalog/dish/D0053.webp",
+      "small": "/catalog/dish/D0053-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0055": {
+      "path": "/catalog/dish/D0055.webp",
+      "small": "/catalog/dish/D0055-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0056": {
+      "path": "/catalog/dish/D0056.webp",
+      "small": "/catalog/dish/D0056-sm.webp",
+      "source": "urn:twiggy:generated:dish-02:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0076": {
+      "path": "/catalog/dish/D0076.webp",
+      "small": "/catalog/dish/D0076-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0077": {
+      "path": "/catalog/dish/D0077.webp",
+      "small": "/catalog/dish/D0077-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0080": {
+      "path": "/catalog/dish/D0080.webp",
+      "small": "/catalog/dish/D0080-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0476": {
+      "path": "/catalog/dish/D0476.webp",
+      "small": "/catalog/dish/D0476-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0451": {
+      "path": "/catalog/dish/D0451.webp",
+      "small": "/catalog/dish/D0451-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0103": {
+      "path": "/catalog/dish/D0103.webp",
+      "small": "/catalog/dish/D0103-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0105": {
+      "path": "/catalog/dish/D0105.webp",
+      "small": "/catalog/dish/D0105-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0106": {
+      "path": "/catalog/dish/D0106.webp",
+      "small": "/catalog/dish/D0106-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0177": {
+      "path": "/catalog/dish/D0177.webp",
+      "small": "/catalog/dish/D0177-sm.webp",
+      "source": "urn:twiggy:generated:dish-03:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0126": {
+      "path": "/catalog/dish/D0126.webp",
+      "small": "/catalog/dish/D0126-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0127": {
+      "path": "/catalog/dish/D0127.webp",
+      "small": "/catalog/dish/D0127-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0128": {
+      "path": "/catalog/dish/D0128.webp",
+      "small": "/catalog/dish/D0128-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0726": {
+      "path": "/catalog/dish/D0726.webp",
+      "small": "/catalog/dish/D0726-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0328": {
+      "path": "/catalog/dish/D0328.webp",
+      "small": "/catalog/dish/D0328-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0752": {
+      "path": "/catalog/dish/D0752.webp",
+      "small": "/catalog/dish/D0752-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0201": {
+      "path": "/catalog/dish/D0201.webp",
+      "small": "/catalog/dish/D0201-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0402": {
+      "path": "/catalog/dish/D0402.webp",
+      "small": "/catalog/dish/D0402-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0206": {
+      "path": "/catalog/dish/D0206.webp",
+      "small": "/catalog/dish/D0206-sm.webp",
+      "source": "urn:twiggy:generated:dish-04:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0204": {
+      "path": "/catalog/dish/D0204.webp",
+      "small": "/catalog/dish/D0204-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0207": {
+      "path": "/catalog/dish/D0207.webp",
+      "small": "/catalog/dish/D0207-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1053": {
+      "path": "/catalog/dish/D1053.webp",
+      "small": "/catalog/dish/D1053-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0408": {
+      "path": "/catalog/dish/D0408.webp",
+      "small": "/catalog/dish/D0408-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0407": {
+      "path": "/catalog/dish/D0407.webp",
+      "small": "/catalog/dish/D0407-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0351": {
+      "path": "/catalog/dish/D0351.webp",
+      "small": "/catalog/dish/D0351-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0352": {
+      "path": "/catalog/dish/D0352.webp",
+      "small": "/catalog/dish/D0352-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0353": {
+      "path": "/catalog/dish/D0353.webp",
+      "small": "/catalog/dish/D0353-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0377": {
+      "path": "/catalog/dish/D0377.webp",
+      "small": "/catalog/dish/D0377-sm.webp",
+      "source": "urn:twiggy:generated:dish-05:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0228": {
+      "path": "/catalog/dish/D0228.webp",
+      "small": "/catalog/dish/D0228-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0427": {
+      "path": "/catalog/dish/D0427.webp",
+      "small": "/catalog/dish/D0427-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0628": {
+      "path": "/catalog/dish/D0628.webp",
+      "small": "/catalog/dish/D0628-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0701": {
+      "path": "/catalog/dish/D0701.webp",
+      "small": "/catalog/dish/D0701-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0027": {
+      "path": "/catalog/dish/D0027.webp",
+      "small": "/catalog/dish/D0027-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0226": {
+      "path": "/catalog/dish/D0226.webp",
+      "small": "/catalog/dish/D0226-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1028": {
+      "path": "/catalog/dish/D1028.webp",
+      "small": "/catalog/dish/D1028-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0708": {
+      "path": "/catalog/dish/D0708.webp",
+      "small": "/catalog/dish/D0708-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0229": {
+      "path": "/catalog/dish/D0229.webp",
+      "small": "/catalog/dish/D0229-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0428": {
+      "path": "/catalog/dish/D0428.webp",
+      "small": "/catalog/dish/D0428-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:9",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0704": {
+      "path": "/catalog/dish/D0704.webp",
+      "small": "/catalog/dish/D0704-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:10",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2103": {
+      "path": "/catalog/dish/D2103.webp",
+      "small": "/catalog/dish/D2103-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:11",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0552": {
+      "path": "/catalog/dish/D0552.webp",
+      "small": "/catalog/dish/D0552-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:12",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0953": {
+      "path": "/catalog/dish/D0953.webp",
+      "small": "/catalog/dish/D0953-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:13",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0152": {
+      "path": "/catalog/dish/D0152.webp",
+      "small": "/catalog/dish/D0152-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:14",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0553": {
+      "path": "/catalog/dish/D0553.webp",
+      "small": "/catalog/dish/D0553-sm.webp",
+      "source": "urn:twiggy:generated:priority-a:15",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0032": {
+      "path": "/catalog/dish/D0032.webp",
+      "small": "/catalog/dish/D0032-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0432": {
+      "path": "/catalog/dish/D0432.webp",
+      "small": "/catalog/dish/D0432-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0827": {
+      "path": "/catalog/dish/D0827.webp",
+      "small": "/catalog/dish/D0827-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0710": {
+      "path": "/catalog/dish/D0710.webp",
+      "small": "/catalog/dish/D0710-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0754": {
+      "path": "/catalog/dish/D0754.webp",
+      "small": "/catalog/dish/D0754-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0954": {
+      "path": "/catalog/dish/D0954.webp",
+      "small": "/catalog/dish/D0954-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1154": {
+      "path": "/catalog/dish/D1154.webp",
+      "small": "/catalog/dish/D1154-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1954": {
+      "path": "/catalog/dish/D1954.webp",
+      "small": "/catalog/dish/D1954-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1551": {
+      "path": "/catalog/dish/D1551.webp",
+      "small": "/catalog/dish/D1551-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2352": {
+      "path": "/catalog/dish/D2352.webp",
+      "small": "/catalog/dish/D2352-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:9",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0154": {
+      "path": "/catalog/dish/D0154.webp",
+      "small": "/catalog/dish/D0154-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:10",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1553": {
+      "path": "/catalog/dish/D1553.webp",
+      "small": "/catalog/dish/D1553-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:11",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0478": {
+      "path": "/catalog/dish/D0478.webp",
+      "small": "/catalog/dish/D0478-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:12",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0680": {
+      "path": "/catalog/dish/D0680.webp",
+      "small": "/catalog/dish/D0680-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:13",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0277": {
+      "path": "/catalog/dish/D0277.webp",
+      "small": "/catalog/dish/D0277-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:14",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0479": {
+      "path": "/catalog/dish/D0479.webp",
+      "small": "/catalog/dish/D0479-sm.webp",
+      "source": "urn:twiggy:generated:priority-b:15",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0404": {
+      "path": "/catalog/dish/D0404.webp",
+      "small": "/catalog/dish/D0404-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0606": {
+      "path": "/catalog/dish/D0606.webp",
+      "small": "/catalog/dish/D0606-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1937": {
+      "path": "/catalog/dish/D1937.webp",
+      "small": "/catalog/dish/D1937-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0205": {
+      "path": "/catalog/dish/D0205.webp",
+      "small": "/catalog/dish/D0205-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0326": {
+      "path": "/catalog/dish/D0326.webp",
+      "small": "/catalog/dish/D0326-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1404": {
+      "path": "/catalog/dish/D1404.webp",
+      "small": "/catalog/dish/D1404-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2327": {
+      "path": "/catalog/dish/D2327.webp",
+      "small": "/catalog/dish/D2327-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0327": {
+      "path": "/catalog/dish/D0327.webp",
+      "small": "/catalog/dish/D0327-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0929": {
+      "path": "/catalog/dish/D0929.webp",
+      "small": "/catalog/dish/D0929-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1126": {
+      "path": "/catalog/dish/D1126.webp",
+      "small": "/catalog/dish/D1126-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:9",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1405": {
+      "path": "/catalog/dish/D1405.webp",
+      "small": "/catalog/dish/D1405-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:10",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0727": {
+      "path": "/catalog/dish/D0727.webp",
+      "small": "/catalog/dish/D0727-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:11",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1129": {
+      "path": "/catalog/dish/D1129.webp",
+      "small": "/catalog/dish/D1129-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:12",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1401": {
+      "path": "/catalog/dish/D1401.webp",
+      "small": "/catalog/dish/D1401-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:13",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2127": {
+      "path": "/catalog/dish/D2127.webp",
+      "small": "/catalog/dish/D2127-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:14",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0129": {
+      "path": "/catalog/dish/D0129.webp",
+      "small": "/catalog/dish/D0129-sm.webp",
+      "source": "urn:twiggy:generated:priority-c:15",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0602": {
+      "path": "/catalog/dish/D0602.webp",
+      "small": "/catalog/dish/D0602-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0802": {
+      "path": "/catalog/dish/D0802.webp",
+      "small": "/catalog/dish/D0802-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1931": {
+      "path": "/catalog/dish/D1931.webp",
+      "small": "/catalog/dish/D1931-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0806": {
+      "path": "/catalog/dish/D0806.webp",
+      "small": "/catalog/dish/D0806-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0652": {
+      "path": "/catalog/dish/D0652.webp",
+      "small": "/catalog/dish/D0652-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0851": {
+      "path": "/catalog/dish/D0851.webp",
+      "small": "/catalog/dish/D0851-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2277": {
+      "path": "/catalog/dish/D2277.webp",
+      "small": "/catalog/dish/D2277-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2978": {
+      "path": "/catalog/dish/D2978.webp",
+      "small": "/catalog/dish/D2978-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0279": {
+      "path": "/catalog/dish/D0279.webp",
+      "small": "/catalog/dish/D0279-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1076": {
+      "path": "/catalog/dish/D1076.webp",
+      "small": "/catalog/dish/D1076-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:9",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0280": {
+      "path": "/catalog/dish/D0280.webp",
+      "small": "/catalog/dish/D0280-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:10",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0677": {
+      "path": "/catalog/dish/D0677.webp",
+      "small": "/catalog/dish/D0677-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:11",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1151": {
+      "path": "/catalog/dish/D1151.webp",
+      "small": "/catalog/dish/D1151-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:12",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0955": {
+      "path": "/catalog/dish/D0955.webp",
+      "small": "/catalog/dish/D0955-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:13",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1152": {
+      "path": "/catalog/dish/D1152.webp",
+      "small": "/catalog/dish/D1152-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:14",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1352": {
+      "path": "/catalog/dish/D1352.webp",
+      "small": "/catalog/dish/D1352-sm.webp",
+      "source": "urn:twiggy:generated:priority-d:15",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2556": {
+      "path": "/catalog/dish/D2556.webp",
+      "small": "/catalog/dish/D2556-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0398": {
+      "path": "/catalog/dish/D0398.webp",
+      "small": "/catalog/dish/D0398-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2329": {
+      "path": "/catalog/dish/D2329.webp",
+      "small": "/catalog/dish/D2329-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2497": {
+      "path": "/catalog/dish/D2497.webp",
+      "small": "/catalog/dish/D2497-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0845": {
+      "path": "/catalog/dish/D0845.webp",
+      "small": "/catalog/dish/D0845-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2039": {
+      "path": "/catalog/dish/D2039.webp",
+      "small": "/catalog/dish/D2039-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0834": {
+      "path": "/catalog/dish/D0834.webp",
+      "small": "/catalog/dish/D0834-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0430": {
+      "path": "/catalog/dish/D0430.webp",
+      "small": "/catalog/dish/D0430-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2498": {
+      "path": "/catalog/dish/D2498.webp",
+      "small": "/catalog/dish/D2498-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0893": {
+      "path": "/catalog/dish/D0893.webp",
+      "small": "/catalog/dish/D0893-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:9",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2697": {
+      "path": "/catalog/dish/D2697.webp",
+      "small": "/catalog/dish/D2697-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:10",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2087": {
+      "path": "/catalog/dish/D2087.webp",
+      "small": "/catalog/dish/D2087-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:11",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2988": {
+      "path": "/catalog/dish/D2988.webp",
+      "small": "/catalog/dish/D2988-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:12",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1991": {
+      "path": "/catalog/dish/D1991.webp",
+      "small": "/catalog/dish/D1991-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:13",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0794": {
+      "path": "/catalog/dish/D0794.webp",
+      "small": "/catalog/dish/D0794-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:14",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1088": {
+      "path": "/catalog/dish/D1088.webp",
+      "small": "/catalog/dish/D1088-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-1:15",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1239": {
+      "path": "/catalog/dish/D1239.webp",
+      "small": "/catalog/dish/D1239-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1677": {
+      "path": "/catalog/dish/D1677.webp",
+      "small": "/catalog/dish/D1677-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1696": {
+      "path": "/catalog/dish/D1696.webp",
+      "small": "/catalog/dish/D1696-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0004": {
+      "path": "/catalog/dish/D0004.webp",
+      "small": "/catalog/dish/D0004-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0009": {
+      "path": "/catalog/dish/D0009.webp",
+      "small": "/catalog/dish/D0009-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0008": {
+      "path": "/catalog/dish/D0008.webp",
+      "small": "/catalog/dish/D0008-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0019": {
+      "path": "/catalog/dish/D0019.webp",
+      "small": "/catalog/dish/D0019-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0010": {
+      "path": "/catalog/dish/D0010.webp",
+      "small": "/catalog/dish/D0010-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0011": {
+      "path": "/catalog/dish/D0011.webp",
+      "small": "/catalog/dish/D0011-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:9",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0013": {
+      "path": "/catalog/dish/D0013.webp",
+      "small": "/catalog/dish/D0013-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:10",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0012": {
+      "path": "/catalog/dish/D0012.webp",
+      "small": "/catalog/dish/D0012-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:11",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0014": {
+      "path": "/catalog/dish/D0014.webp",
+      "small": "/catalog/dish/D0014-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:12",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0016": {
+      "path": "/catalog/dish/D0016.webp",
+      "small": "/catalog/dish/D0016-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:13",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0017": {
+      "path": "/catalog/dish/D0017.webp",
+      "small": "/catalog/dish/D0017-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:14",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0021": {
+      "path": "/catalog/dish/D0021.webp",
+      "small": "/catalog/dish/D0021-sm.webp",
+      "source": "urn:twiggy:generated:city-priority-2:15",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0015": {
+      "path": "/catalog/dish/D0015.webp",
+      "small": "/catalog/dish/D0015-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0023": {
+      "path": "/catalog/dish/D0023.webp",
+      "small": "/catalog/dish/D0023-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0024": {
+      "path": "/catalog/dish/D0024.webp",
+      "small": "/catalog/dish/D0024-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0042": {
+      "path": "/catalog/dish/D0042.webp",
+      "small": "/catalog/dish/D0042-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0018": {
+      "path": "/catalog/dish/D0018.webp",
+      "small": "/catalog/dish/D0018-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0020": {
+      "path": "/catalog/dish/D0020.webp",
+      "small": "/catalog/dish/D0020-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0035": {
+      "path": "/catalog/dish/D0035.webp",
+      "small": "/catalog/dish/D0035-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0038": {
+      "path": "/catalog/dish/D0038.webp",
+      "small": "/catalog/dish/D0038-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0022": {
+      "path": "/catalog/dish/D0022.webp",
+      "small": "/catalog/dish/D0022-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0030": {
+      "path": "/catalog/dish/D0030.webp",
+      "small": "/catalog/dish/D0030-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:9",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0036": {
+      "path": "/catalog/dish/D0036.webp",
+      "small": "/catalog/dish/D0036-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:10",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0043": {
+      "path": "/catalog/dish/D0043.webp",
+      "small": "/catalog/dish/D0043-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:11",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0025": {
+      "path": "/catalog/dish/D0025.webp",
+      "small": "/catalog/dish/D0025-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:12",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0037": {
+      "path": "/catalog/dish/D0037.webp",
+      "small": "/catalog/dish/D0037-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:13",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0048": {
+      "path": "/catalog/dish/D0048.webp",
+      "small": "/catalog/dish/D0048-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:14",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0049": {
+      "path": "/catalog/dish/D0049.webp",
+      "small": "/catalog/dish/D0049-sm.webp",
+      "source": "urn:twiggy:generated:menu-priority:15",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0831": {
+      "path": "/catalog/dish/D0831.webp",
+      "small": "/catalog/dish/D0831-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2041": {
+      "path": "/catalog/dish/D2041.webp",
+      "small": "/catalog/dish/D2041-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1229": {
+      "path": "/catalog/dish/D1229.webp",
+      "small": "/catalog/dish/D1229-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1801": {
+      "path": "/catalog/dish/D1801.webp",
+      "small": "/catalog/dish/D1801-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D1802": {
+      "path": "/catalog/dish/D1802.webp",
+      "small": "/catalog/dish/D1802-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:4",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0033": {
+      "path": "/catalog/dish/D0033.webp",
+      "small": "/catalog/dish/D0033-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:5",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0034": {
+      "path": "/catalog/dish/D0034.webp",
+      "small": "/catalog/dish/D0034-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:6",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0029": {
+      "path": "/catalog/dish/D0029.webp",
+      "small": "/catalog/dish/D0029-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:7",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0236": {
+      "path": "/catalog/dish/D0236.webp",
+      "small": "/catalog/dish/D0236-sm.webp",
+      "source": "urn:twiggy:generated:final-priority:8",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2035": {
+      "path": "/catalog/dish/D2035.webp",
+      "small": "/catalog/dish/D2035-sm.webp",
+      "source": "urn:twiggy:generated:home-priority:0",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2490": {
+      "path": "/catalog/dish/D2490.webp",
+      "small": "/catalog/dish/D2490-sm.webp",
+      "source": "urn:twiggy:generated:home-priority:1",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D2886": {
+      "path": "/catalog/dish/D2886.webp",
+      "small": "/catalog/dish/D2886-sm.webp",
+      "source": "urn:twiggy:generated:home-priority:2",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "D0039": {
+      "path": "/catalog/dish/D0039.webp",
+      "small": "/catalog/dish/D0039-sm.webp",
+      "source": "urn:twiggy:generated:home-priority:3",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    }
+  },
+  "restaurant": {
+    "R001": {
+      "path": "/catalog/restaurant/r001-menu-v3.webp",
+      "small": "/catalog/restaurant/r001-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r001",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R002": {
+      "path": "/catalog/restaurant/r002-menu-v3.webp",
+      "small": "/catalog/restaurant/r002-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dosai.jpg",
+      "artist": "Krishnarajagopal2011",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "generated": false
+    },
+    "R003": {
+      "path": "/catalog/restaurant/r003-menu-v3.webp",
+      "small": "/catalog/restaurant/r003-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_Manchurian_(Hyderabad_Style)_(11960049916).jpg",
+      "artist": "Abhinaba Basu from Redmond, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "generated": false
+    },
+    "R004": {
+      "path": "/catalog/restaurant/r004-menu-v3.webp",
+      "small": "/catalog/restaurant/r004-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_biryani_3.jpg",
+      "artist": "pelican",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R005": {
+      "path": "/catalog/restaurant/r005-menu-v3.webp",
+      "small": "/catalog/restaurant/r005-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhel_puri_Snack.jpg",
+      "artist": "Sandhiya Rangasami",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "generated": false
+    },
+    "R006": {
+      "path": "/catalog/restaurant/r006-menu-v3.webp",
+      "small": "/catalog/restaurant/r006-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Khichdi_1.jpg",
+      "artist": "Dolon Prova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R007": {
+      "path": "/catalog/restaurant/r007-menu-v3.webp",
+      "small": "/catalog/restaurant/r007-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moong_dal_ka_halwa....punjabi_dish.jpg",
+      "artist": "Garvit Khanna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R008": {
+      "path": "/catalog/restaurant/r008-menu-v3.webp",
+      "small": "/catalog/restaurant/r008-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Odia_Style_Dahi_bara_Puri_Odisha-IMG_953.jpg",
+      "artist": "Subhransuphotography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R009": {
+      "path": "/catalog/restaurant/r009-menu-v3.webp",
+      "small": "/catalog/restaurant/r009-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aloo_gobi.jpg",
+      "artist": "Unknown",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R010": {
+      "path": "/catalog/restaurant/r010-menu-v3.webp",
+      "small": "/catalog/restaurant/r010-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dosa_homemade.jpg",
+      "artist": "Hrishikes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R011": {
+      "path": "/catalog/restaurant/r011-menu-v3.webp",
+      "small": "/catalog/restaurant/r011-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilly_Paneer_01.jpg",
+      "artist": "Marajozkee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R012": {
+      "path": "/catalog/restaurant/r012-menu-v3.webp",
+      "small": "/catalog/restaurant/r012-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
+      "artist": "Subhrajyoti07",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R013": {
+      "path": "/catalog/restaurant/r013-menu-v3.webp",
+      "small": "/catalog/restaurant/r013-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gujiya-Home-India-UttarPradesh-Lucknow-DSC001.jpg",
+      "artist": "Nikitamahoviya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R014": {
+      "path": "/catalog/restaurant/r014-menu-v3.webp",
+      "small": "/catalog/restaurant/r014-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Totapuri_moong_dal_kosambari.jpg",
+      "artist": "Vidya pmysore",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R015": {
+      "path": "/catalog/restaurant/r015-menu-v3.webp",
+      "small": "/catalog/restaurant/r015-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Amritsari_Fried_Fish.JPG",
+      "artist": "Miansari66",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "generated": false
+    },
+    "R016": {
+      "path": "/catalog/restaurant/r016-menu-v3.webp",
+      "small": "/catalog/restaurant/r016-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chettinad_Nandu_Masala.jpg",
+      "artist": "Praveena Thangaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R017": {
+      "path": "/catalog/restaurant/r017-menu-v3.webp",
+      "small": "/catalog/restaurant/r017-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kofta_Curry_(cropped).JPG",
+      "artist": "Miansari66",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "generated": false
+    },
+    "R018": {
+      "path": "/catalog/restaurant/r018-menu-v3.webp",
+      "small": "/catalog/restaurant/r018-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Homely_Dosa.JPG",
+      "artist": "Mailz2kumar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R019": {
+      "path": "/catalog/restaurant/r019-menu-v3.webp",
+      "small": "/catalog/restaurant/r019-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r019",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R020": {
+      "path": "/catalog/restaurant/r020-menu-v3.webp",
+      "small": "/catalog/restaurant/r020-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_biriyani-_My_cafe_restaurant_-_Meghalaya_DSC_009.jpg",
+      "artist": "Gitika Gayan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R021": {
+      "path": "/catalog/restaurant/r021-menu-v3.webp",
+      "small": "/catalog/restaurant/r021-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_cuisine-Panipuri-03.jpg",
+      "artist": "Ramakrishna Reddy y",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R022": {
+      "path": "/catalog/restaurant/r022-menu-v3.webp",
+      "small": "/catalog/restaurant/r022-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chingri_Bhapa.jpg",
+      "artist": "Prianxi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R023": {
+      "path": "/catalog/restaurant/r023-menu-v3.webp",
+      "small": "/catalog/restaurant/r023-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kheer.jpg",
+      "artist": "stu spivack",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R024": {
+      "path": "/catalog/restaurant/r024-menu-v3.webp",
+      "small": "/catalog/restaurant/r024-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chingri_Macher_Malai_Curry.jpg",
+      "artist": "Riya Chattopadhyay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R025": {
+      "path": "/catalog/restaurant/r025-menu-v3.webp",
+      "small": "/catalog/restaurant/r025-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nizami_Murgh_Masala_02.jpg",
+      "artist": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R026": {
+      "path": "/catalog/restaurant/r026-menu-v3.webp",
+      "small": "/catalog/restaurant/r026-menu-v3-sm.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Idli_Sambar.JPG",
+      "artist": "Soumya dey at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "generated": false
+    },
+    "R027": {
+      "path": "/catalog/restaurant/r027-menu-v3.webp",
+      "small": "/catalog/restaurant/r027-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tofu_fries_with_sweet_chilli_sauce_(19172708213).jpg",
+      "artist": "sunny mama",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R028": {
+      "path": "/catalog/restaurant/r028-menu-v3.webp",
+      "small": "/catalog/restaurant/r028-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dindigul_Thalappakatti_Biryani_1.jpg",
+      "artist": "Maharana7573",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R029": {
+      "path": "/catalog/restaurant/r029-menu-v3.webp",
+      "small": "/catalog/restaurant/r029-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:4_feet_Dosa.jpg",
+      "artist": "Harshmander Rastogi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R030": {
+      "path": "/catalog/restaurant/r030-menu-v3.webp",
+      "small": "/catalog/restaurant/r030-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_Tabbouleh.JPG",
+      "artist": "Artusername",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "generated": false
+    },
+    "R031": {
+      "path": "/catalog/restaurant/r031-menu-v3.webp",
+      "small": "/catalog/restaurant/r031-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r031",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R032": {
+      "path": "/catalog/restaurant/r032-menu-v3.webp",
+      "small": "/catalog/restaurant/r032-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kappa-and-meen-curry.jpg",
+      "artist": "Sumitsurai",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "generated": false
+    },
+    "R033": {
+      "path": "/catalog/restaurant/r033-menu-v3.webp",
+      "small": "/catalog/restaurant/r033-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Paneer_Korma_with_Gravy.jpg",
+      "artist": "Manish Kumar Majumdar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R034": {
+      "path": "/catalog/restaurant/r034-menu-v3.webp",
+      "small": "/catalog/restaurant/r034-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dosa_and_Gravy.jpg",
+      "artist": "Shruti1493",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R035": {
+      "path": "/catalog/restaurant/r035-menu-v3.webp",
+      "small": "/catalog/restaurant/r035-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Crispy_chilli_baby_corn.....jpg",
+      "artist": "Dikshita Bairagi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R036": {
+      "path": "/catalog/restaurant/r036-menu-v3.webp",
+      "small": "/catalog/restaurant/r036-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kolkata_mutton_biryani.jpg",
+      "artist": "DeepanjanGhosh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R037": {
+      "path": "/catalog/restaurant/r037-menu-v3.webp",
+      "small": "/catalog/restaurant/r037-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhalla_papdi.JPG",
+      "artist": "Nishlovesfod",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R038": {
+      "path": "/catalog/restaurant/r038-menu-v3.webp",
+      "small": "/catalog/restaurant/r038-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cobb_salad,_15_October_2010.jpg",
+      "artist": "Jodimichelle",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "generated": false
+    },
+    "R039": {
+      "path": "/catalog/restaurant/r039-menu-v3.webp",
+      "small": "/catalog/restaurant/r039-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bandar_Laddu.jpg",
+      "artist": "Bal1234",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R040": {
+      "path": "/catalog/restaurant/r040-menu-v3.webp",
+      "small": "/catalog/restaurant/r040-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fish_moilee_moily_molee.jpg",
+      "artist": "CNEcija12345",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R041": {
+      "path": "/catalog/restaurant/r041-menu-v3.webp",
+      "small": "/catalog/restaurant/r041-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_Tandoori_prepared_in_Malvan_style.jpg",
+      "artist": "Amitkumar Si",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R042": {
+      "path": "/catalog/restaurant/r042-menu-v3.webp",
+      "small": "/catalog/restaurant/r042-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Idli_and_Medu_Vada.JPG",
+      "artist": "OdetomyLife",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R043": {
+      "path": "/catalog/restaurant/r043-menu-v3.webp",
+      "small": "/catalog/restaurant/r043-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Coconut_Curry_(6737777777).jpg",
+      "artist": "Jen Arrr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R044": {
+      "path": "/catalog/restaurant/r044-menu-v3.webp",
+      "small": "/catalog/restaurant/r044-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Biryani_IMG_001.jpg",
+      "artist": "Phadke09",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R045": {
+      "path": "/catalog/restaurant/r045-menu-v3.webp",
+      "small": "/catalog/restaurant/r045-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sev_Puri.jpg",
+      "artist": "https://www.flickr.com/photos/feastguru_kirti/",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R046": {
+      "path": "/catalog/restaurant/r046-menu-v3.webp",
+      "small": "/catalog/restaurant/r046-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Salade_Mechouwya,_Tunisie,_juin_2021.jpg",
+      "artist": "Habib M'henni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R047": {
+      "path": "/catalog/restaurant/r047-menu-v3.webp",
+      "small": "/catalog/restaurant/r047-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gajar_Ka_Halwa_a_famous_Indian_Sweet_Dish_01.jpg",
+      "artist": "Bugatti Enthusiast Aishwary Raj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R048": {
+      "path": "/catalog/restaurant/r048-menu-v3.webp",
+      "small": "/catalog/restaurant/r048-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ajwaini_Fish_Tikka.jpg",
+      "artist": "Msroshni905",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R049": {
+      "path": "/catalog/restaurant/r049-menu-v3.webp",
+      "small": "/catalog/restaurant/r049-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r049",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R050": {
+      "path": "/catalog/restaurant/r050-menu-v3.webp",
+      "small": "/catalog/restaurant/r050-menu-v3-sm.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Rajasthani_Raj_Kachori.jpg",
+      "artist": "Jaipuriamanasi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R051": {
+      "path": "/catalog/restaurant/r051-menu-v3.webp",
+      "small": "/catalog/restaurant/r051-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Honey_chilli_potato_2.jpg",
+      "artist": "Gannu03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R052": {
+      "path": "/catalog/restaurant/r052-menu-v3.webp",
+      "small": "/catalog/restaurant/r052-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucknowi_Mutton_Matka_Dum_Biriyani.jpg",
+      "artist": "Kalesh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R053": {
+      "path": "/catalog/restaurant/r053-menu-v3.webp",
+      "small": "/catalog/restaurant/r053-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Crispy_Pani_Puri.jpg",
+      "artist": "Teena Sometimes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R054": {
+      "path": "/catalog/restaurant/r054-menu-v3.webp",
+      "small": "/catalog/restaurant/r054-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeera_aloo_served_with_sprouts_and_dal.jpg",
+      "artist": "Kanikatwl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R055": {
+      "path": "/catalog/restaurant/r055-menu-v3.webp",
+      "small": "/catalog/restaurant/r055-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r055",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R056": {
+      "path": "/catalog/restaurant/r056-menu-v3.webp",
+      "small": "/catalog/restaurant/r056-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Goan_typical_meal_--_fish,_curry_and_rice.jpg",
+      "artist": "Fredericknoronha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R057": {
+      "path": "/catalog/restaurant/r057-menu-v3.webp",
+      "small": "/catalog/restaurant/r057-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Shahjahani_Khichdi_(9307081572).jpg",
+      "artist": "Devika",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R058": {
+      "path": "/catalog/restaurant/r058-menu-v3.webp",
+      "small": "/catalog/restaurant/r058-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bachelor_Dosa.jpg",
+      "artist": "Aakash D V",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R059": {
+      "path": "/catalog/restaurant/r059-menu-v3.webp",
+      "small": "/catalog/restaurant/r059-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Schezwan_Egg_Fried_Rice_with_raitha_03.jpg",
+      "artist": "Nandhinikandhasamy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R060": {
+      "path": "/catalog/restaurant/r060-menu-v3.webp",
+      "small": "/catalog/restaurant/r060-menu-v3-sm.webp",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg",
+      "artist": "Mahi Tatavarty",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R061": {
+      "path": "/catalog/restaurant/r061-menu-v3.webp",
+      "small": "/catalog/restaurant/r061-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Aloo_Mutter_tikki_chaat.jpg",
+      "artist": "Pullak Parag Khetan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R062": {
+      "path": "/catalog/restaurant/r062-menu-v3.webp",
+      "small": "/catalog/restaurant/r062-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gujarati_Kathiyawadi_Dish.JPG",
+      "artist": "Jalpaparakhiya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R063": {
+      "path": "/catalog/restaurant/r063-menu-v3.webp",
+      "small": "/catalog/restaurant/r063-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_Gulab_Jamun_in_a_plate_01.jpg",
+      "artist": "Suyash.dwivedi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R064": {
+      "path": "/catalog/restaurant/r064-menu-v3.webp",
+      "small": "/catalog/restaurant/r064-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ballonvine_leaves_dosai_-_traditional_organic_food_of_tamil_nadu.jpg",
+      "artist": "Prabapabu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R065": {
+      "path": "/catalog/restaurant/r065-menu-v3.webp",
+      "small": "/catalog/restaurant/r065-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhindi_masala_(49657981033).jpg",
+      "artist": "やましこ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "generated": false
+    },
+    "R066": {
+      "path": "/catalog/restaurant/r066-menu-v3.webp",
+      "small": "/catalog/restaurant/r066-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dosa_Served_in_Handmade_%22Pattal%22.jpg",
+      "artist": "Sachin Gupta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R067": {
+      "path": "/catalog/restaurant/r067-menu-v3.webp",
+      "small": "/catalog/restaurant/r067-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakka_Noodles,_Veg_Manchurian_PK009.jpg",
+      "artist": "PallaviKhale",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R068": {
+      "path": "/catalog/restaurant/r068-menu-v3.webp",
+      "small": "/catalog/restaurant/r068-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sindhi_Biryani.JPG",
+      "artist": "Miansari66",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "generated": false
+    },
+    "R069": {
+      "path": "/catalog/restaurant/r069-menu-v3.webp",
+      "small": "/catalog/restaurant/r069-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaat_and_golgappa.jpg",
+      "artist": "Santosh1510",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R070": {
+      "path": "/catalog/restaurant/r070-menu-v3.webp",
+      "small": "/catalog/restaurant/r070-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tehri_With_Kachumbar_Salad.JPG",
+      "artist": "Miansari66",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "generated": false
+    },
+    "R071": {
+      "path": "/catalog/restaurant/r071-menu-v3.webp",
+      "small": "/catalog/restaurant/r071-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_dosa.jpg",
+      "artist": "Sahil tiwarie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R072": {
+      "path": "/catalog/restaurant/r072-menu-v3.webp",
+      "small": "/catalog/restaurant/r072-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Prawns_Balchao.jpg",
+      "artist": "notpresleybutelvis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R073": {
+      "path": "/catalog/restaurant/r073-menu-v3.webp",
+      "small": "/catalog/restaurant/r073-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r073",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R074": {
+      "path": "/catalog/restaurant/r074-menu-v3.webp",
+      "small": "/catalog/restaurant/r074-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dosa_with_stew.JPG",
+      "artist": "Nairdeepa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R075": {
+      "path": "/catalog/restaurant/r075-menu-v3.webp",
+      "small": "/catalog/restaurant/r075-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tasty_hakka_noodles_image.jpg",
+      "artist": "SGUae",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "generated": false
+    },
+    "R076": {
+      "path": "/catalog/restaurant/r076-menu-v3.webp",
+      "small": "/catalog/restaurant/r076-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyderabadi_Chicken_Biryani.jpg",
+      "artist": "Garrett Ziegler from New York, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "generated": false
+    },
+    "R077": {
+      "path": "/catalog/restaurant/r077-menu-v3.webp",
+      "small": "/catalog/restaurant/r077-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Churmur_chola.jpg",
+      "artist": "Anwasha12",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R078": {
+      "path": "/catalog/restaurant/r078-menu-v3.webp",
+      "small": "/catalog/restaurant/r078-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chickentandoori.jpg",
+      "artist": "kspoddar",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "generated": false
+    },
+    "R079": {
+      "path": "/catalog/restaurant/r079-menu-v3.webp",
+      "small": "/catalog/restaurant/r079-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jalebi_6.jpg",
+      "artist": "Gannu03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R080": {
+      "path": "/catalog/restaurant/r080-menu-v3.webp",
+      "small": "/catalog/restaurant/r080-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Prawn_Biryani_by_Sukla_Dhar.jpg",
+      "artist": "Sukla Dhar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R081": {
+      "path": "/catalog/restaurant/r081-menu-v3.webp",
+      "small": "/catalog/restaurant/r081-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kangri_Dham_with_chana_dal_,_maani_and_white_rice.jpg",
+      "artist": "Niyati Sharma 1505",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R082": {
+      "path": "/catalog/restaurant/r082-menu-v3.webp",
+      "small": "/catalog/restaurant/r082-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:PLAIN_DOSA_-_Mini_Madras_2026-03-13.jpg",
+      "artist": "Andy Li",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "generated": false
+    },
+    "R083": {
+      "path": "/catalog/restaurant/r083-menu-v3.webp",
+      "small": "/catalog/restaurant/r083-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gobi_manchurian.jpg",
+      "artist": "scaredy_kat",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "generated": false
+    },
+    "R084": {
+      "path": "/catalog/restaurant/r084-menu-v3.webp",
+      "small": "/catalog/restaurant/r084-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Biriyani_with_a_piece_of_chicken_fry.JPG",
+      "artist": "Sandhya T P",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R085": {
+      "path": "/catalog/restaurant/r085-menu-v3.webp",
+      "small": "/catalog/restaurant/r085-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r085",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R086": {
+      "path": "/catalog/restaurant/r086-menu-v3.webp",
+      "small": "/catalog/restaurant/r086-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kodo_millet_khichdi.jpg",
+      "artist": "Medhi jyoti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R087": {
+      "path": "/catalog/restaurant/r087-menu-v3.webp",
+      "small": "/catalog/restaurant/r087-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kheer_Rice_Pudding_Indian_Sweet_Buffalo_New_York.jpg",
+      "artist": "purdman1",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "generated": false
+    },
+    "R088": {
+      "path": "/catalog/restaurant/r088-menu-v3.webp",
+      "small": "/catalog/restaurant/r088-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%90%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87_%E0%A6%87%E0%A6%B2%E0%A6%BF%E0%A6%B6.jpg",
+      "artist": "রিজওয়ান আহমেদ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R089": {
+      "path": "/catalog/restaurant/r089-menu-v3.webp",
+      "small": "/catalog/restaurant/r089-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dal_Makhani_along_with_Naan.jpg",
+      "artist": "Barry Pousman from New York, NY",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "generated": false
+    },
+    "R090": {
+      "path": "/catalog/restaurant/r090-menu-v3.webp",
+      "small": "/catalog/restaurant/r090-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rava_Dosa_with_Coconut_Chutney.jpg",
+      "artist": "SamarthBhandavale",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R091": {
+      "path": "/catalog/restaurant/r091-menu-v3.webp",
+      "small": "/catalog/restaurant/r091-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_Chilli_1.jpg",
+      "artist": "Gaurav Dhwaj Khadka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R092": {
+      "path": "/catalog/restaurant/r092-menu-v3.webp",
+      "small": "/catalog/restaurant/r092-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Veg_Triple_Schezwan_Fried_Rice_Vishwanand_2026-01-28.jpg",
+      "artist": "Sakurakat",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "generated": false
+    },
+    "R093": {
+      "path": "/catalog/restaurant/r093-menu-v3.webp",
+      "small": "/catalog/restaurant/r093-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Corn_papdi_chaat.jpg",
+      "artist": "Kanikatwl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R094": {
+      "path": "/catalog/restaurant/r094-menu-v3.webp",
+      "small": "/catalog/restaurant/r094-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:quinoa",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R095": {
+      "path": "/catalog/restaurant/r095-menu-v3.webp",
+      "small": "/catalog/restaurant/r095-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moong_Dal_Halwa_and_Mysore_Pak_Sweet_Dish_Desert.jpg",
+      "artist": "Dev Jadiya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R096": {
+      "path": "/catalog/restaurant/r096-menu-v3.webp",
+      "small": "/catalog/restaurant/r096-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Seer_Fish_Fry.JPG",
+      "artist": "Nithin bolar k",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "generated": false
+    },
+    "R097": {
+      "path": "/catalog/restaurant/r097-menu-v3.webp",
+      "small": "/catalog/restaurant/r097-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:White_Chana_Madra.jpg",
+      "artist": "Niyati Sharma 1505",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R098": {
+      "path": "/catalog/restaurant/r098-menu-v3.webp",
+      "small": "/catalog/restaurant/r098-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Astoria_dosai.jpg",
+      "artist": "Johngoldwinraja",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R099": {
+      "path": "/catalog/restaurant/r099-menu-v3.webp",
+      "small": "/catalog/restaurant/r099-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Mackeral_Fry.JPG",
+      "artist": "Nithin bolar k",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "generated": false
+    },
+    "R100": {
+      "path": "/catalog/restaurant/r100-menu-v3.webp",
+      "small": "/catalog/restaurant/r100-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Biriyani_with_Chicken_fry,_Raita,_Pickle_and_Fruit_Salad.jpg",
+      "artist": "Nish.j.c",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R101": {
+      "path": "/catalog/restaurant/r101-menu-v3.webp",
+      "small": "/catalog/restaurant/r101-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Daulat_Chaat_in_Old_Delhi.JPG",
+      "artist": "Missmansipants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R102": {
+      "path": "/catalog/restaurant/r102-menu-v3.webp",
+      "small": "/catalog/restaurant/r102-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:paneer",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R103": {
+      "path": "/catalog/restaurant/r103-menu-v3.webp",
+      "small": "/catalog/restaurant/r103-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rabri_Malpua.jpg",
+      "artist": "Ms.ithm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R104": {
+      "path": "/catalog/restaurant/r104-menu-v3.webp",
+      "small": "/catalog/restaurant/r104-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:White_Rice_Dhal_%26_Seer_Fish_Fry.JPG",
+      "artist": "Nithin bolar k",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "generated": false
+    },
+    "R105": {
+      "path": "/catalog/restaurant/r105-menu-v3.webp",
+      "small": "/catalog/restaurant/r105-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chana_Masala_-_Mohammed_-_Spice_Of_Life_2024-05-27.jpg",
+      "artist": "Andy Li",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "generated": false
+    },
+    "R106": {
+      "path": "/catalog/restaurant/r106-menu-v3.webp",
+      "small": "/catalog/restaurant/r106-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:millet",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R107": {
+      "path": "/catalog/restaurant/r107-menu-v3.webp",
+      "small": "/catalog/restaurant/r107-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilli_Soyabean_Chunks.JPG",
+      "artist": "Aindrilachanda",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R108": {
+      "path": "/catalog/restaurant/r108-menu-v3.webp",
+      "small": "/catalog/restaurant/r108-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Biryani_By_Fatima.jpg",
+      "artist": "Fatimahope",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    },
+    "R109": {
+      "path": "/catalog/restaurant/r109-menu-v3.webp",
+      "small": "/catalog/restaurant/r109-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:r109",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R110": {
+      "path": "/catalog/restaurant/r110-menu-v3.webp",
+      "small": "/catalog/restaurant/r110-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:sprouts",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R111": {
+      "path": "/catalog/restaurant/r111-menu-v3.webp",
+      "small": "/catalog/restaurant/r111-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rasmalai_with_carrot.jpg",
+      "artist": "Shreya13jain",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R112": {
+      "path": "/catalog/restaurant/r112-menu-v3.webp",
+      "small": "/catalog/restaurant/r112-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fish_Fry_-_Kolkata_2014-02-13_2642.JPG",
+      "artist": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "generated": false
+    },
+    "R113": {
+      "path": "/catalog/restaurant/r113-menu-v3.webp",
+      "small": "/catalog/restaurant/r113-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jackfruit_curry_with_rice.jpg",
+      "artist": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R114": {
+      "path": "/catalog/restaurant/r114-menu-v3.webp",
+      "small": "/catalog/restaurant/r114-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pesarattu.jpg",
+      "artist": "Ryallabandi at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "generated": false
+    },
+    "R115": {
+      "path": "/catalog/restaurant/r115-menu-v3.webp",
+      "small": "/catalog/restaurant/r115-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Manchow_soup_-_Indo-Chinese_cuisine.jpg",
+      "artist": "Sarkar Sayantan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R116": {
+      "path": "/catalog/restaurant/r116-menu-v3.webp",
+      "small": "/catalog/restaurant/r116-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_biryani_rice.jpg",
+      "artist": "Karan Jagdale",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R117": {
+      "path": "/catalog/restaurant/r117-menu-v3.webp",
+      "small": "/catalog/restaurant/r117-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Paani_Puri.jpg",
+      "artist": "Prads2189",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R118": {
+      "path": "/catalog/restaurant/r118-menu-v3.webp",
+      "small": "/catalog/restaurant/r118-menu-v3-sm.webp",
+      "source": "urn:twiggy:menu-cover:chicken",
+      "artist": "OpenAI image generation",
+      "license": "AI-generated illustration",
+      "licenseUrl": "https://openai.com/policies/terms-of-use/",
+      "generated": true
+    },
+    "R119": {
+      "path": "/catalog/restaurant/r119-menu-v3.webp",
+      "small": "/catalog/restaurant/r119-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Notun_Gurer_Sandesh.png",
+      "artist": "Sucharitabanerji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "generated": false
+    },
+    "R120": {
+      "path": "/catalog/restaurant/r120-menu-v3.webp",
+      "small": "/catalog/restaurant/r120-menu-v3-sm.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Veg_Gobhi_Manchurian.JPG",
+      "artist": "Sanya1492",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "generated": false
+    }
+  }
+}

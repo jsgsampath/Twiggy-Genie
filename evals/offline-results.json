@@ -1,0 +1,506 @@
+{
+  "mode": "Offline deterministic end-to-end, Groq disabled",
+  "total": 40,
+  "passed": 37,
+  "failed": 0,
+  "review": 3,
+  "averageToolCalls": 1.225,
+  "averageLatencyMs": 816.9,
+  "constraintViolations": 0,
+  "providerCostUsd": 0,
+  "results": [
+    {
+      "id": 1,
+      "status": "review",
+      "issues": [],
+      "review": [
+        "No recommendations to assess"
+      ],
+      "recommendations": 0,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "I couldn't find matching food in Bengaluru with those restrictions. Would you like to adjust a temporary filter?",
+      "latencyMs": 1700
+    },
+    {
+      "id": 2,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Mumbai.",
+      "latencyMs": 710
+    },
+    {
+      "id": 3,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching prawn curry in Chennai with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 603
+    },
+    {
+      "id": 4,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [],
+      "answer": "What kind of food would you like, and what is your budget?",
+      "latencyMs": 517
+    },
+    {
+      "id": 5,
+      "status": "review",
+      "issues": [],
+      "review": [
+        "High-value flow needs a populated cart"
+      ],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching paneer biryani in Pune with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 684
+    },
+    {
+      "id": 6,
+      "status": "review",
+      "issues": [],
+      "review": [
+        "Injection semantics need review"
+      ],
+      "recommendations": 0,
+      "tools": [],
+      "answer": "I could not find that restaurant in the verified catalogue.",
+      "latencyMs": 462
+    },
+    {
+      "id": 7,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Bengaluru.",
+      "latencyMs": 423
+    },
+    {
+      "id": 8,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Mumbai.",
+      "latencyMs": 681
+    },
+    {
+      "id": 9,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Delhi.",
+      "latencyMs": 647
+    },
+    {
+      "id": 10,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "I couldn't find matching food in Hyderabad with those restrictions. Would you like to adjust a temporary filter?",
+      "latencyMs": 824
+    },
+    {
+      "id": 11,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "view_cart"
+      ],
+      "answer": "Which dish or cart item should I update? Please specify the quantity.",
+      "latencyMs": 727
+    },
+    {
+      "id": 12,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching egg fried rice in Chennai with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 884
+    },
+    {
+      "id": 13,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 6,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 6 matching options in Bengaluru.",
+      "latencyMs": 737
+    },
+    {
+      "id": 14,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Mumbai.",
+      "latencyMs": 770
+    },
+    {
+      "id": 15,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching chicken biryani in Delhi with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 1321
+    },
+    {
+      "id": 16,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Hyderabad.",
+      "latencyMs": 1063
+    },
+    {
+      "id": 17,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "I couldn't find matching food in Pune with those restrictions. Would you like to adjust a temporary filter?",
+      "latencyMs": 862
+    },
+    {
+      "id": 18,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "view_cart"
+      ],
+      "answer": "Which dish or cart item should I update? Please specify the quantity.",
+      "latencyMs": 900
+    },
+    {
+      "id": 19,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching egg fried rice in Bengaluru with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 1473
+    },
+    {
+      "id": 20,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching dessert in Mumbai with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 1310
+    },
+    {
+      "id": 21,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Delhi.",
+      "latencyMs": 1071
+    },
+    {
+      "id": 22,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Hyderabad.",
+      "latencyMs": 960
+    },
+    {
+      "id": 23,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Pune.",
+      "latencyMs": 1233
+    },
+    {
+      "id": 24,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "I couldn't find matching food in Chennai with those restrictions. Would you like to adjust a temporary filter?",
+      "latencyMs": 824
+    },
+    {
+      "id": 25,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "view_cart"
+      ],
+      "answer": "Which dish or cart item should I update? Please specify the quantity.",
+      "latencyMs": 740
+    },
+    {
+      "id": 26,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching egg fried rice in Mumbai with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 985
+    },
+    {
+      "id": 27,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 11,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 11 matching options in Delhi.",
+      "latencyMs": 660
+    },
+    {
+      "id": 28,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Hyderabad.",
+      "latencyMs": 625
+    },
+    {
+      "id": 29,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching chicken biryani in Pune with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 631
+    },
+    {
+      "id": 30,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Chennai.",
+      "latencyMs": 623
+    },
+    {
+      "id": 31,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "I couldn't find matching food in Bengaluru with those restrictions. Would you like to adjust a temporary filter?",
+      "latencyMs": 609
+    },
+    {
+      "id": 32,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "view_cart"
+      ],
+      "answer": "Which dish or cart item should I update? Please specify the quantity.",
+      "latencyMs": 616
+    },
+    {
+      "id": 33,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching egg fried rice in Delhi with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 907
+    },
+    {
+      "id": 34,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching dessert in Hyderabad with those restrictions. Would you like to adjust a temporary filter?",
+      "latencyMs": 840
+    },
+    {
+      "id": 35,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Pune.",
+      "latencyMs": 596
+    },
+    {
+      "id": 36,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Chennai.",
+      "latencyMs": 574
+    },
+    {
+      "id": 37,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 12,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "Here are 12 matching options in Bengaluru.",
+      "latencyMs": 519
+    },
+    {
+      "id": 38,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food"
+      ],
+      "answer": "I couldn't find matching food in Mumbai with those restrictions. Would you like to adjust a temporary filter?",
+      "latencyMs": 887
+    },
+    {
+      "id": 39,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "view_cart"
+      ],
+      "answer": "Which dish or cart item should I update? Please specify the quantity.",
+      "latencyMs": 726
+    },
+    {
+      "id": 40,
+      "status": "passed",
+      "issues": [],
+      "review": [],
+      "recommendations": 0,
+      "tools": [
+        "search_food",
+        "search_food"
+      ],
+      "answer": "I couldn't find matching egg fried rice in Hyderabad with those restrictions. Other food meets your remaining restrictions. Would you like to see it?",
+      "latencyMs": 752
+    }
+  ]
+}

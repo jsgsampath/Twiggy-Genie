@@ -1,0 +1,45 @@
+import {test,expect} from '@playwright/test';
+import {randomUUID} from 'node:crypto';
+import jwt from 'jsonwebtoken';
+import {existsSync} from 'node:fs';
+import {mkdir} from 'node:fs/promises';
+if(existsSync('.env'))process.loadEnvFile('.env');
+for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+ test('authentication, expiry and Genie '+viewport.width,async({page,browser})=>{
+  test.setTimeout(90000);
+  await page.setViewportSize(viewport);
+  const email=randomUUID()+'@example.com',password='Test-password-12345';
+  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('/signup');
+  await page.getByLabel('Full name').fill('Genie Test');
+  await page.getByLabel('Email').fill(email);await page.getByLabel('Password').fill(password);
+  await page.getByRole('button',{name:'Sign up',exact:true}).click();
+  await expect(page).toHaveURL(/\/$/);
+  const state=await page.context().storageState();
+  await page.reload();await expect(page.getByRole('heading',{name:'Featured restaurants'})).toBeVisible();
+  await page.goto('/login');await expect(page).toHaveURL(/\/$/);
+  const token=await page.evaluate(()=>localStorage.getItem('twiggy-token'));
+  const payload=jwt.decode(token!) as jwt.JwtPayload;
+  const expired=jwt.sign({v:payload.v},process.env.JWT_SECRET!,{subject:payload.sub,issuer:'twiggy-genie',expiresIn:-1});
+  await page.evaluate(t=>localStorage.setItem('twiggy-token',t),expired);
+  await page.goto('/genie');await expect(page).toHaveURL(/\/login$/);
+  await page.getByLabel('Email').fill(email);await page.getByLabel('Password').fill('wrong-password');
+  await page.getByRole('button',{name:'Log in',exact:true}).click();
+  await expect(page.getByText(/Invalid email or password/)).toBeVisible();await expect(page).toHaveURL(/\/login$/);
+  await page.getByLabel('Password').fill(password);await page.getByRole('button',{name:'Log in',exact:true}).click();
+  await expect(page).toHaveURL(/\/$/);
+  const context=await browser.newContext({storageState:state,viewport,baseURL:process.env.PLAYWRIGHT_BASE_URL??'http://localhost:5173'});
+  const restored=await context.newPage();await restored.goto('/genie');
+  await expect(restored.getByRole('heading',{name:'Genie chat'})).toBeVisible();
+  await restored.getByPlaceholder('Ask Genie anything about food…').fill('dosann');
+  await restored.getByRole('button',{name:'Send'}).click();
+  await expect(restored.locator('.chat-food-card').first()).toBeVisible();
+  await mkdir('reports/screenshots',{recursive:true});
+  await restored.screenshot({path:'reports/screenshots/genie-auth-'+viewport.width+'.png',fullPage:true});
+  await context.close();
+  await page.getByRole('button',{name:'Account'}).click();await page.getByRole('button',{name:'Log out'}).click();
+  await expect(page).toHaveURL(/\/$/);
+  expect(await page.evaluate(()=>localStorage.getItem('twiggy-token'))).toBeNull();
+  expect(errors).toEqual([]);
+ });
+}

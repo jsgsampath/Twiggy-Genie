@@ -1,0 +1,169 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model User {
+  id String @id @default(cuid())
+  email String @unique
+  tokenVersion Int @default(0)
+  passwordHash String
+  name String
+  createdAt DateTime @default(now())
+  profile Profile?
+  cart Cart?
+  orders Order[]
+  conversations Conversation[]
+  confirmations OrderConfirmation[]
+}
+model Profile {
+  userId String @id
+  user User @relation(fields:[userId], references:[id], onDelete:Cascade)
+  city String @default("Bengaluru")
+  diet String @default("nonveg")
+  allergens String[] @default([])
+  budget Int @default(1000)
+  cuisines String[] @default([])
+  spice Int @default(3)
+  address String @default("")
+  lat Float?
+  lng Float?
+  version Int @default(0)
+}
+model Restaurant {
+  imagePath String?
+  id String @id
+  name String
+  city String
+  cuisine String
+  description String
+  lat Float
+  lng Float
+  rating Float
+  openHours String
+  isOpen Boolean
+  priceBand Int
+  dishes Dish[]
+  @@index([city,cuisine])
+}
+model Dish {
+  imagePath String?
+  id String @id
+  restaurantId String
+  restaurant Restaurant @relation(fields:[restaurantId], references:[id])
+  name String
+  vegType String
+  jainFriendly Boolean
+  spiceLevel Int
+  allergens String[]
+  allergensKnown Boolean @default(false)
+  price Int
+  prepMinutes Int
+  rating Float
+  available Boolean @default(true)
+  cartItems CartItem[]
+  @@index([restaurantId])
+}
+model Cart {
+  id String @id @default(cuid())
+  userId String @unique
+  user User @relation(fields:[userId], references:[id], onDelete:Cascade)
+  version Int @default(0)
+  items CartItem[]
+}
+model CartItem {
+  id String @id @default(cuid())
+  cartId String
+  cart Cart @relation(fields:[cartId], references:[id], onDelete:Cascade)
+  dishId String
+  dish Dish @relation(fields:[dishId], references:[id])
+  quantity Int
+  @@unique([cartId,dishId])
+}
+model OrderConfirmation {
+  id String @id @default(uuid())
+  userId String
+  user User @relation(fields:[userId], references:[id], onDelete:Cascade)
+  fingerprint String
+  total Int
+  expiresAt DateTime
+  highValueApproved Boolean @default(false)
+  consumed Boolean @default(false)
+  createdAt DateTime @default(now())
+  conversationId String?
+}
+model GenieAction {
+  id String @id @default(cuid())
+  userId String
+  requestId String
+  payloadHash String
+  result Json
+  createdAt DateTime @default(now())
+  @@unique([userId, requestId])
+}
+model ChatSubmission {
+  id String @id @default(cuid())
+  userId String
+  requestId String
+  textHash String
+  status String
+  events Json
+  createdAt DateTime @default(now())
+  @@unique([userId, requestId])
+}
+model Order {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields:[userId], references:[id])
+  confirmationId String @unique
+  restaurantId String
+  total Int
+  status String @default("PLACED")
+  createdAt DateTime @default(now())
+  items OrderItem[]
+  history OrderStatusHistory[]
+  @@index([userId,createdAt])
+}
+model OrderItem {
+  id String @id @default(cuid())
+  orderId String
+  order Order @relation(fields:[orderId], references:[id], onDelete:Cascade)
+  dishId String
+  name String
+  price Int
+  quantity Int
+}
+model OrderStatusHistory {
+  id String @id @default(cuid())
+  orderId String
+  order Order @relation(fields:[orderId], references:[id], onDelete:Cascade)
+  status String
+  createdAt DateTime @default(now())
+  @@unique([orderId,status])
+}
+model Conversation {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields:[userId], references:[id], onDelete:Cascade)
+  createdAt DateTime @default(now())
+  messages Message[]
+}
+model Message {
+  id String @id @default(cuid())
+  conversationId String
+  conversation Conversation @relation(fields:[conversationId], references:[id], onDelete:Cascade)
+  role String
+  content String
+  createdAt DateTime @default(now())
+  executions ToolExecution[]
+}
+model ToolExecution {
+  id String @id @default(cuid())
+  messageId String
+  message Message @relation(fields:[messageId], references:[id], onDelete:Cascade)
+  name String
+  result Json
+  createdAt DateTime @default(now())
+}

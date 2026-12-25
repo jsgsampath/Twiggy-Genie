@@ -1,0 +1,24 @@
+.catalog-image { background:#f8eee1 }
+.catalog-image[data-loading="true"] { background:linear-gradient(110deg,#f8eee1 25%,#fff8ef 45%,#f8eee1 65%);background-size:220% 100%;animation:catalog-loading 1.3s linear infinite }
+.catalog-image img { transition:opacity .2s ease }
+.catalog-image[data-loading="true"] img { opacity:0 }
+@keyframes catalog-loading { to { background-position:-220% 0 } }
+@media(prefers-reduced-motion:reduce) { .catalog-image[data-loading="true"] { animation:none } }
+.order-thumbs { display:flex; gap:5px; margin:7px 0 }
+.order-thumbs .catalog-image { width:46px; height:40px; border-radius:7px }
+.order-thumbs .catalog-placeholder { padding:2px; gap:0 }
+.order-thumbs .catalog-placeholder strong,.order-thumbs .catalog-placeholder small { display:none }
+.tracking-cover { height:120px; border-radius:12px; margin:12px 0 }
+.menu-hero>.catalog-image { flex:0 0 36% }
+.menu-hero>.catalog-image img,.chat-recs .catalog-image img { width:100%;height:100% }
+.menu-item>.catalog-image { flex:0 0 95px }
+.chat-recs .catalog-image { flex-shrink:0 }
+.chat-recs .catalog-placeholder .placeholder-icon svg,
+.mini-dish .catalog-placeholder .placeholder-icon svg,
+.cart-row .catalog-placeholder .placeholder-icon svg,
+.line-item .catalog-placeholder .placeholder-icon svg { width:16px;height:16px }
+@media(max-width:620px) {
+ .menu-item>.catalog-image { flex:0 0 52px }
+ .mini-dish>.catalog-image { width:100%; height:65px }
+ .menu-hero>.catalog-image { height:115px }
+}

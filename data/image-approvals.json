@@ -1,0 +1,80 @@
+[
+  {
+    "entityType": "dish",
+    "entityId": "D0006",
+    "name": "Medu Vada",
+    "file": "assets/image-sources/medu-vada.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Medu_Vada.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Lubnakarim06",
+    "verification": "visual",
+    "confidence": "exact",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "entityType": "dish",
+    "entityId": "D0751",
+    "name": "Gulab Jamun",
+    "file": "assets/image-sources/gulab-jamun.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Sapra5379",
+    "verification": "visual",
+    "confidence": "exact",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "entityType": "dish",
+    "entityId": "D0203",
+    "name": "Dal Makhani",
+    "file": "assets/image-sources/dal-makhani.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Radhikamprabhu82",
+    "verification": "visual",
+    "confidence": "exact",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "entityType": "dish",
+    "entityId": "D0202",
+    "name": "Chole Bhature",
+    "file": "assets/image-sources/chole-bhature.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chole_Bhature_from_Nagpur.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Dheerajk88",
+    "verification": "visual",
+    "confidence": "exact",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "entityType": "dish",
+    "entityId": "D0102",
+    "name": "Vada Pav",
+    "file": "assets/image-sources/vada-pav.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vada_Pav-Indian_street_food.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Rutvi Mistry",
+    "verification": "visual",
+    "confidence": "exact",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "entityType": "dish",
+    "entityId": "D0101",
+    "name": "Pav Bhaji",
+    "file": "assets/image-sources/pav-bhaji.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bambayya_Pav_bhaji.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Rupali Banarase",
+    "verification": "visual",
+    "confidence": "exact",
+    "verifiedAt": "2026-12-23"
+  }
+]

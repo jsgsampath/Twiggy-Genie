@@ -1,0 +1,40 @@
+import {test,expect} from '@playwright/test';
+import {mkdir,writeFile} from 'node:fs/promises';
+test('live Groq automatic ordering and real cart confirmation',async({page,request})=>{
+ test.skip(process.env.LIVE_ORDER_BROWSER!=='1','Live Groq requires authorization');
+ test.setTimeout(120000);
+ const auth=await request.post('/api/eval/token',{data:{city:'Bengaluru',diet:'nonveg',allergens:[],budget:1000}});
+ expect(auth.ok()).toBeTruthy();const {token}=await auth.json();
+ const headers={Authorization:'Bearer '+token};
+ await page.addInitScript(t=>{localStorage.setItem('twiggy-token',t);localStorage.setItem('twiggy-city','Bengaluru')},token);
+ const errors:string[]=[],failed:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+ page.on('requestfailed',r=>{if(!r.failure()?.errorText.includes('ABORTED'))failed.push(r.url())});
+ await page.goto('/genie');const observations:unknown[]=[];
+ for(const [query,expected] of [['order me one masala dosa','Masala Dosa'],['order one rava upma for me','Rava Upma']]){
+  await request.delete('/api/cart',{headers});
+  await page.getByPlaceholder('Ask Genie anything about food…').fill(query);
+  const [response]=await Promise.all([page.waitForResponse(r=>r.url().includes('/api/chat')&&r.request().method()==='POST'),page.getByRole('button',{name:'Send'}).click()]);
+  await response.finished();
+  const events=(await response.text()).split('\n\n').filter(x=>x.startsWith('data: ')).map(x=>JSON.parse(x.slice(6)));
+  expect(events.filter(e=>e.type==='error')).toEqual([]);
+  const preview=events.find(e=>e.type==='order_preview')?.preview;
+  expect(preview?.confirmation_id).toBeTruthy();
+  expect(events.filter(e=>e.type==='tool').map(e=>e.name)).toEqual(['resolve_order_food','add_genie_items','preview_order']);
+  expect(events.some(e=>e.type==='order')).toBeFalsy();
+  const cart=await (await request.get('/api/cart',{headers})).json();
+  expect(cart.items).toHaveLength(1);expect(cart.items[0].quantity).toBe(1);
+  expect(cart.items[0].dish.name.toLowerCase()).toContain(expected.toLowerCase());
+  await expect(page.getByRole('button',{name:'Confirm Order'}).last()).toBeVisible();
+  await mkdir('reports/screenshots',{recursive:true});
+  await page.screenshot({path:'reports/screenshots/genie-order-'+expected.toLowerCase().replaceAll(' ','-')+'.png',fullPage:true});
+  observations.push({query,tools:events.filter(e=>e.type==='tool').map(e=>e.name),dish:cart.items[0].dish.name,quantity:cart.items[0].quantity,confirmation:true});
+  const [placed]=await Promise.all([page.waitForResponse(r=>r.url().includes('/api/orders/place')&&r.request().method()==='POST'),page.getByRole('button',{name:'Confirm Order'}).last().click()]);
+  expect(placed.ok()).toBeTruthy();
+  await expect(page.getByRole('link',{name:/View tracking/}).last()).toBeVisible();
+  const orders=await (await request.get('/api/orders',{headers})).json();
+  expect(orders.length).toBe(observations.length);
+  expect((await (await request.get('/api/cart',{headers})).json()).items).toHaveLength(0);
+ }
+ expect(errors).toEqual([]);expect(failed).toEqual([]);
+ await writeFile('reports/genie-order-live.json',JSON.stringify({observations,errors,failed},null,2)+'\n');
+});

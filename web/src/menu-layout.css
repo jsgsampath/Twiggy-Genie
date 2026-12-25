@@ -1,0 +1,99 @@
+/* The menu route owns the viewport. The header and category bar occupy real
+   layout space, and only the list below the category bar scrolls. */
+body:has(#root .restaurant-detail){overflow:hidden}
+#root:has(.restaurant-detail){height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+#root:has(.restaurant-detail)>header{flex:0 0 auto}
+#root:has(.restaurant-detail)>footer{display:none}
+#root .restaurant-detail{
+ display:flex;flex-direction:column;flex:1 1 0;min-height:0;
+ padding-top:clamp(8px,1.5vh,16px);padding-bottom:12px;
+}
+.restaurant-detail>.text-link{flex:0 0 auto;margin-bottom:8px;align-self:flex-start}
+.restaurant-detail .detail-hero{
+ flex:0 0 auto;min-height:0;height:clamp(112px,20vh,210px);
+ grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);
+}
+.restaurant-detail .detail-hero>.catalog-image{height:100%;min-height:0}
+.restaurant-detail .detail-heading{padding:12px clamp(14px,2.3vw,34px);min-width:0}
+.restaurant-detail .detail-heading h1{font-size:clamp(22px,3vw,40px);line-height:1.1;margin:3px 0 6px}
+.restaurant-detail .detail-heading p{font-size:14px;line-height:1.35;margin:5px 0}
+.restaurant-detail .detail-stats{gap:6px 12px}
+.restaurant-detail .mobile-restaurant-info{display:none}
+.restaurant-detail .menu-title{flex:0 0 auto;margin:8px 0 0;font-size:24px;line-height:1.2}
+.restaurant-detail .menu-tools{flex:0 0 auto;margin:8px 0;gap:8px}
+.restaurant-detail .menu-workspace{
+ display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:18px;
+ flex:1 1 0;min-height:0;min-width:0;
+}
+.restaurant-detail .menu-scroller-layout{
+ display:flex;flex-direction:column;min-height:0;min-width:0;
+ border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#faf7f2;
+}
+.restaurant-detail .menu-category-bar{
+ display:flex;flex:0 0 auto;flex-wrap:nowrap;align-items:center;gap:8px;
+ overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+ padding:10px 12px;background:#faf7f2;border-bottom:1px solid var(--line);
+ scrollbar-width:thin;
+}
+.restaurant-detail .menu-category-bar a{
+ flex:0 0 auto;white-space:nowrap;text-decoration:none;color:#57473c;
+ border:1px solid #e2d9cf;border-radius:100px;background:#fff;padding:8px 14px;
+ font-size:14px;font-weight:650;
+}
+.restaurant-detail .menu-category-bar a[aria-current="location"]{
+ background:#236448;color:#fff;border-color:#236448;
+}
+.restaurant-detail .menu-category-bar a:focus-visible,
+.restaurant-detail .menu-scroll-content:focus-visible{outline:2px solid var(--deep);outline-offset:-2px}
+.restaurant-detail .menu-scroll-content{
+ flex:1 1 0;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;
+ overscroll-behavior-y:contain;scrollbar-gutter:stable;padding:12px;
+}
+.restaurant-detail .menu-group{margin:12px 0 22px;scroll-margin:0}
+.restaurant-detail .menu-group:first-child{margin-top:0}
+.restaurant-detail .menu-group .menu-item{scroll-margin:0}
+.restaurant-detail .menu-item>.cart-quantity-control{flex:0 0 auto;margin-top:0}
+.restaurant-detail .menu-cart{position:static;align-self:start;max-height:100%;overflow:auto}
+.restaurant-detail .recommend-links{margin-bottom:14px}
+.restaurant-detail .mobile-menu-cart{display:none}
+@media(max-width:760px){
+ .restaurant-detail .menu-workspace{grid-template-columns:minmax(0,1fr);gap:0}
+ .restaurant-detail .menu-cart{display:none}
+ .restaurant-detail .detail-hero{
+  height:auto;min-height:78px;display:grid;grid-template-columns:76px minmax(0,1fr);
+  border-radius:13px;align-items:center;overflow:visible;
+ }
+ .restaurant-detail .detail-hero>.catalog-image{width:76px;height:76px;border-radius:12px 0 0 12px}
+ .restaurant-detail .detail-heading{padding:6px 10px;align-self:auto}
+ .restaurant-detail .detail-heading .kicker{font-size:10px;margin:0}
+ .restaurant-detail .detail-heading h1{font-size:21px;margin:2px 0 3px}
+ .restaurant-detail .detail-heading .detail-stats{font-size:11px;gap:4px 8px}
+ .restaurant-detail .detail-heading>p,.restaurant-detail .detail-heading>small{display:none}
+ .restaurant-detail .mobile-restaurant-info{display:block;font-size:12px;color:var(--muted)}
+ .restaurant-detail .mobile-restaurant-info summary{cursor:pointer}
+ .restaurant-detail .mobile-restaurant-info[open] p{max-height:18vh;overflow:auto}
+ .restaurant-detail .menu-title{font-size:20px;margin-top:5px}
+ .restaurant-detail .menu-tools{margin:5px 0;gap:5px}
+ .restaurant-detail .menu-search{max-width:none;flex-basis:100%;padding:7px 10px}
+ .restaurant-detail .diet-filters{gap:5px}
+ .restaurant-detail .diet-filters button{padding:5px 10px;font-size:12px}
+ .restaurant-detail .menu-category-bar{padding:7px 8px;gap:6px}
+ .restaurant-detail .menu-category-bar a{font-size:13px;padding:7px 11px}
+ .restaurant-detail .menu-scroll-content{padding:8px;scrollbar-gutter:auto}
+ .restaurant-detail .menu-item{
+  display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:8px;align-items:start;padding:12px;
+ }
+ .restaurant-detail .menu-item>.catalog-image{width:64px;height:60px}
+ .restaurant-detail .menu-item>.cart-quantity-control{grid-column:1 / -1}
+ .restaurant-detail .mobile-menu-cart{
+  position:static;display:flex;flex:0 0 auto;margin-top:7px;
+  padding:9px 12px;border-radius:10px;
+ }
+}
+@media(max-height:560px){
+ .restaurant-detail .detail-hero{height:76px;min-height:0}
+ .restaurant-detail .detail-heading>p,.restaurant-detail .detail-heading>small{display:none}
+ .restaurant-detail .menu-title{display:none}
+ .restaurant-detail>.text-link{margin-bottom:3px}
+ .restaurant-detail .menu-tools{margin:4px 0}
+}
